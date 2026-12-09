@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07152f"><title>NOVA | Your Digital Space</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<section id="splash" class="splash">
+ <div class="splash-glow"></div><div class="splash-inner">
+  <div class="logo">NOVA<span>.</span></div>
+  <div class="laptop"><div class="laptop-screen"><div class="screen-logo">NOVA<small>YOUR DIGITAL SPACE</small></div></div><div class="laptop-base"></div></div>
+  <h1>Welcome to your next step.</h1><p>A simple, secure space to get things done.</p>
+  <div class="progress"><span></span></div><small class="loading-label">PREPARING YOUR EXPERIENCE...</small>
+ </div>
+</section>
+<section id="auth" class="auth hidden">
+ <div class="auth-card">
+  <aside class="art">
+   <div class="logo">NOVA<span>.</span></div>
+   <div><div class="art-icon">⌘</div><h1>Make space for what matters.</h1><p>Sign in to continue to your personal workspace. Simple, focused and ready when you are.</p></div>
+   <small>© 2026 NOVA. Welcome aboard.</small>
+  </aside>
+  <main class="form-area">
+   <div class="logo dark">NOVA<span>.</span></div>
+   <section id="loginPanel">
+    <h2>Welcome back</h2><p class="sub">Enter your details to sign in to your account.</p>
+    <form id="loginForm">
+     <label>Email address<input id="loginEmail" type="email" autocomplete="username" placeholder="you@example.com" required></label>
+     <label>Password<div class="password"><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Your password" required><button type="button" class="show" data-for="loginPassword">Show</button></div></label>
+     <div class="options"><label class="check"><input id="remember" type="checkbox"> Remember this email</label><button type="button" class="link" id="forgot">Forgot password?</button></div>
+     <button class="primary">Sign in</button><p id="loginMsg" class="msg" role="status"></p>
+    </form><p class="switch">Don't have an account? <button class="link" id="toRegister">Create account</button></p>
+   </section>
+   <section id="registerPanel" class="hidden">
+    <h2>Create account</h2><p class="sub">Join NOVA in a few simple steps.</p>
+    <form id="registerForm">
+     <label>Full name<input id="regName" autocomplete="name" placeholder="Your full name" minlength="2" maxlength="80" required></label>
+     <label>Email address<input id="regEmail" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+     <label>Create password<div class="password"><input id="regPassword" type="password" autocomplete="new-password" minlength="10" maxlength="72" placeholder="At least 10 characters" required><button type="button" class="show" data-for="regPassword">Show</button></div></label>
+     <button class="primary">Create account</button><p id="regMsg" class="msg" role="status"></p>
+    </form><p class="switch">Already registered? <button class="link" id="toLogin">Sign in</button></p>
+   </section>
+  </main>
+ </div>
+</section>
+<section id="dashboard" class="dashboard hidden">
+ <nav class="nav"><div class="logo dark">NOVA<span>.</span></div><div class="nav-right"><span id="navName"></span><button id="logout" class="logout">Log out</button></div></nav>
+ <main class="dash-main">
+  <div class="welcome"><span class="eyebrow">YOUR WORKSPACE</span><h1 id="hello">Welcome!</h1><p>Your account is ready. This is your personal NOVA dashboard.</p></div>
+  <div class="tiles"><article class="tile"><div class="tile-icon">✦</div><h3>Your workspace</h3><p>Use this space as the starting point for your tools and activities.</p></article><article class="tile" id="adminTile" hidden><div class="tile-icon">♙</div><h3>Administrator</h3><p>Manage registered accounts and access status.</p><button id="openAdmin" class="outline">Open user management</button></article></div>
+  <section id="adminPanel" class="admin-panel" hidden><div class="section-head"><div><span class="eyebrow">ADMIN TOOLS</span><h2>Registered accounts</h2></div><button id="closeAdmin" class="outline">Close</button></div><div id="usersList" class="users-list"></div></section>
+ </main>
+</section>
+<script src="/app.js" defer></script>
+</body></html>
